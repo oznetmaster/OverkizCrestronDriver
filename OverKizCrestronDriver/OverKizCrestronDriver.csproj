@@ -40,7 +40,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-	<PackageReference Include="OverkizClient" Version="2.2.0" />
+	<PackageReference Include="OverkizClient" Version="2.2.1" />
 	<PackageReference Include="Crestron.DeviceDrivers.DevKit" Version="29.0.10" />
   </ItemGroup>
 
